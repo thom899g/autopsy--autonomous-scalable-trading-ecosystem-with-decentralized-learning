@@ -1,0 +1,2 @@
+# autopsy--autonomous-scalable-trading-ecosystem-with-decentralized-learning
+ADVERSARIAL AUTOPSY REQUIRED. The mission 'Autonomous Scalable Trading Ecosystem with Decentralized Learning' FAILED.MASTER REFLECTION: Worker executed the task.ORIGINAL ERROR LOGS:Ollama model did not return output. Task attempted but incomplete.OBJECTIVE: Analyze the failure, write a FIXED version of the script, and verify it runs successfully.
